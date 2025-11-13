@@ -21,6 +21,7 @@ async function getAuth() {
     }
 
     const { env } = await getCloudflareContext();
+    console.error(env.BETTER_AUTH_SECRET);
     const db = await getDb();
 
     cachedAuth = betterAuth({
